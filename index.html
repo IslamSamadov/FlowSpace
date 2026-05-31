@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowSpace — Work Smarter Together</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Exercise 1: Sticky Navigation -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#" class="navbar__logo">
+        <span class="navbar__logo-icon" aria-hidden="true">◆</span>
+        FlowSpace
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="navbar__toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="navbar__hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="navbar__menu">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#signup">Sign up</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Team productivity, reimagined</p>
+        <h1>Focus on what matters.<br /><em>We handle the rest.</em></h1>
+        <p class="hero__lead">
+          FlowSpace brings tasks, docs, and chat into one calm workspace so your team ships faster with less noise.
+        </p>
+        <div class="hero__actions">
+          <a href="#signup" class="btn btn--primary" data-tooltip="Start your 14-day free trial">Get started free</a>
+          <a href="#features" class="btn btn--ghost" data-tooltip="See what FlowSpace can do">Explore features</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__card-preview"></div>
+      </div>
+    </section>
+
+    <!-- Exercise 2: Card Components -->
+    <section id="features" class="section features">
+      <div class="container">
+        <header class="section__header">
+          <h2>Everything your team needs</h2>
+          <p>Powerful modules that work beautifully together.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card__image">
+              <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop" alt="Kanban board on a laptop" width="600" height="400" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__tags">
+                <span class="card__tag">Tasks</span>
+                <span class="card__tag">Kanban</span>
+              </div>
+              <h3 class="card__title">Smart task boards</h3>
+              <p class="card__description">
+                Drag-and-drop boards with automations, due dates, and priorities that keep everyone aligned.
+              </p>
+              <a href="#" class="card__cta" data-tooltip="Learn more about task boards">Learn more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image">
+              <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="Team collaborating in an office" width="600" height="400" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__tags">
+                <span class="card__tag">Docs</span>
+                <span class="card__tag">Wiki</span>
+              </div>
+              <h3 class="card__title">Living documentation</h3>
+              <p class="card__description">
+                Real-time docs with comments, version history, and templates your whole org can trust.
+              </p>
+              <a href="#" class="card__cta" data-tooltip="Explore documentation features">Learn more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__image">
+              <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&h=400&fit=crop" alt="Video call on multiple screens" width="600" height="400" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__tags">
+                <span class="card__tag">Chat</span>
+                <span class="card__tag">Async</span>
+              </div>
+              <h3 class="card__title">Context-rich messaging</h3>
+              <p class="card__description">
+                Threads tied to tasks and docs so conversations never get lost in endless channels.
+              </p>
+              <a href="#" class="card__cta" data-tooltip="See messaging in action">Learn more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercise 5: CSS Grid Gallery -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <header class="section__header">
+          <h2>Built for modern teams</h2>
+          <p>A glimpse into workspaces teams love.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500&h=700&fit=crop" alt="Team meeting" width="500" height="700" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Collaboration hubs</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&h=400&fit=crop" alt="Modern office" width="500" height="400" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Remote-first design</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=400&fit=crop" alt="Analytics dashboard" width="500" height="400" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Insights at a glance</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item--wide">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=400&fit=crop" alt="Brainstorming session" width="800" height="400" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Workshops &amp; retros</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=400&fit=crop" alt="Presentation" width="500" height="400" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Present with clarity</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=500&h=400&fit=crop" alt="Happy team" width="500" height="400" loading="lazy" />
+            <figcaption class="gallery-item__overlay">
+              <span class="gallery-item__title">Culture that scales</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercise 3: Pricing Table -->
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <header class="section__header">
+          <h2>Simple, transparent pricing</h2>
+          <p>Choose the plan that fits your team today.</p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="pricing-tier">
+            <h3 class="pricing-tier__name">Basic</h3>
+            <p class="pricing-tier__price"><span>$0</span>/mo</p>
+            <p class="pricing-tier__desc">For individuals getting started.</p>
+            <ul class="pricing-tier__features">
+              <li>Up to 3 projects</li>
+              <li>5 GB storage</li>
+              <li>Basic integrations</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#signup" class="btn btn--outline" data-tooltip="No credit card required">Start free</a>
+          </article>
+
+          <article class="pricing-tier pricing-tier--recommended">
+            <span class="pricing-tier__badge">Recommended</span>
+            <h3 class="pricing-tier__name">Pro</h3>
+            <p class="pricing-tier__price"><span>$12</span>/user/mo</p>
+            <p class="pricing-tier__desc">For growing teams that need more power.</p>
+            <ul class="pricing-tier__features">
+              <li>Unlimited projects</li>
+              <li>100 GB storage</li>
+              <li>Advanced automations</li>
+              <li>Priority support</li>
+              <li>Custom workflows</li>
+            </ul>
+            <a href="#signup" class="btn btn--primary" data-tooltip="Most popular choice">Try Pro free</a>
+          </article>
+
+          <article class="pricing-tier">
+            <h3 class="pricing-tier__name">Enterprise</h3>
+            <p class="pricing-tier__price"><span>Custom</span></p>
+            <p class="pricing-tier__desc">For organizations with advanced needs.</p>
+            <ul class="pricing-tier__features">
+              <li>SSO &amp; SAML</li>
+              <li>Unlimited storage</li>
+              <li>Dedicated success manager</li>
+              <li>SLA &amp; audit logs</li>
+              <li>On-premise option</li>
+            </ul>
+            <a href="#signup" class="btn btn--outline" data-tooltip="Talk to our sales team">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercise 4: Multi-step Form -->
+    <section id="signup" class="section signup">
+      <div class="container container--narrow">
+        <header class="section__header">
+          <h2>Create your workspace</h2>
+          <p>Three quick steps to get your team onboard.</p>
+        </header>
+
+        <form class="multistep-form">
+          <!-- Step radios (hidden) -->
+          <input type="radio" name="step" id="step-1" class="form-step-input" checked />
+          <input type="radio" name="step" id="step-2" class="form-step-input" />
+          <input type="radio" name="step" id="step-3" class="form-step-input" />
+
+          <!-- Progress indicator -->
+          <ol class="form-progress" aria-label="Form progress">
+            <li class="form-progress__item">
+              <label for="step-1">Account</label>
+            </li>
+            <li class="form-progress__item">
+              <label for="step-2">Team</label>
+            </li>
+            <li class="form-progress__item">
+              <label for="step-3">Plan</label>
+            </li>
+          </ol>
+
+          <!-- Step 1 -->
+          <fieldset class="form-panel" data-step="1">
+            <legend>Your account</legend>
+            <div class="form-group">
+              <label for="fullname">Full name</label>
+              <input type="text" id="fullname" name="fullname" required minlength="2" placeholder="Jane Cooper" />
+              <span class="form-error-msg" data-error="fullname"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" required placeholder="jane@company.com" />
+              <span class="form-error-msg" data-error="email"></span>
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" required minlength="8" placeholder="Min. 8 characters" />
+              <span class="form-error-msg" data-error="password"></span>
+            </div>
+            <button type="button" class="form-nav-btn" data-next="step-2">Continue →</button>
+          </fieldset>
+
+          <!-- Step 2 -->
+          <fieldset class="form-panel" data-step="2">
+            <legend>Your team</legend>
+            <div class="form-group">
+              <label for="workspace">Workspace name</label>
+              <input type="text" id="workspace" name="workspace" required placeholder="Acme Inc." />
+              <span class="form-error-msg" data-error="workspace"></span>
+            </div>
+            <div class="form-group form-group--radios">
+              <span class="form-label">Team size</span>
+              <div class="radio-group">
+                <label class="radio-custom">
+                  <input type="radio" name="size" value="solo" required />
+                  <span class="radio-custom__mark"></span>
+                  Just me
+                </label>
+                <label class="radio-custom">
+                  <input type="radio" name="size" value="small" />
+                  <span class="radio-custom__mark"></span>
+                  2–10 people
+                </label>
+                <label class="radio-custom">
+                  <input type="radio" name="size" value="medium" />
+                  <span class="radio-custom__mark"></span>
+                  11–50 people
+                </label>
+                <label class="radio-custom">
+                  <input type="radio" name="size" value="large" />
+                  <span class="radio-custom__mark"></span>
+                  50+ people
+                </label>
+              </div>
+              <span class="form-error-msg" data-error="size"></span>
+            </div>
+            <div class="form-group form-group--checkbox">
+              <label class="checkbox-custom">
+                <input type="checkbox" name="newsletter" />
+                <span class="checkbox-custom__mark" aria-hidden="true"></span>
+                <span class="checkbox-custom__text">Send me product tips and updates</span>
+              </label>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="form-nav-btn form-nav-btn--back" data-prev="step-1">← Back</button>
+              <button type="button" class="form-nav-btn" data-next="step-3">Continue →</button>
+            </div>
+          </fieldset>
+
+          <!-- Step 3 -->
+          <fieldset class="form-panel" data-step="3">
+            <legend>Choose a plan</legend>
+            <div class="form-group">
+              <span class="form-label">Billing cycle</span>
+              <div class="radio-group radio-group--inline">
+                <label class="radio-custom">
+                  <input type="radio" name="billing" value="monthly" required checked />
+                  <span class="radio-custom__mark"></span>
+                  Monthly
+                </label>
+                <label class="radio-custom">
+                  <input type="radio" name="billing" value="yearly" />
+                  <span class="radio-custom__mark"></span>
+                  Yearly (save 20%)
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="promo">Promo code <span class="optional">(optional)</span></label>
+              <input type="text" id="promo" name="promo" pattern="[A-Z0-9]{6,}" title="Use 6+ uppercase letters or numbers (e.g. FLOW2026)" placeholder="FLOW2026" />
+              <span class="form-error-msg" data-error="promo"></span>
+              <small class="form-hint">6+ uppercase letters or numbers (leave blank if none)</small>
+            </div>
+            <div class="form-nav">
+              <button type="button" class="form-nav-btn form-nav-btn--back" data-prev="step-2">← Back</button>
+              <button type="submit" class="form-nav-btn form-nav-btn--submit" data-tooltip="Click to create your workspace">
+                Create workspace
+              </button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <!-- Challenge 1: CSS-Only Accordion + Challenge 3: Spinner demo -->
+    <section id="faq" class="section faq">
+      <div class="container container--narrow">
+        <header class="section__header">
+          <h2>Frequently asked questions</h2>
+          <p>Quick answers about FlowSpace.</p>
+        </header>
+
+        <div class="accordion">
+          <div class="accordion__item">
+            <input type="checkbox" id="faq-1" class="accordion__toggle" />
+            <label for="faq-1" class="accordion__label">
+              Is there a free trial?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </label>
+            <div class="accordion__content">
+              <p>Yes! Pro comes with a 14-day free trial. No credit card required until you decide to subscribe.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <input type="checkbox" id="faq-2" class="accordion__toggle" />
+            <label for="faq-2" class="accordion__label">
+              Can I import from other tools?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </label>
+            <div class="accordion__content">
+              <p>We support imports from Trello, Asana, Notion, and CSV. Our migration assistant walks you through each step.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <input type="checkbox" id="faq-3" class="accordion__toggle" />
+            <label for="faq-3" class="accordion__label">
+              How secure is my data?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </label>
+            <div class="accordion__content">
+              <p>All data is encrypted in transit and at rest. Enterprise plans include SSO, audit logs, and SOC 2 compliance.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Challenge 3: Loading Spinner -->
+        <div class="spinner-demo">
+          <p class="spinner-demo__label">Syncing your workspace…</p>
+          <div class="spinner" role="status" aria-label="Loading"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 FlowSpace. Built as a CSS exercises showcase.</p>
+      <button type="button" class="btn btn--ghost btn--sm" data-tooltip="We respond within 24 hours">Contact support</button>
+    </div>
+  </footer>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>
